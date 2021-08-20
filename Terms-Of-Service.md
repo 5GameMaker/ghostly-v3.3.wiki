@@ -1,4 +1,12 @@
-ATTENTION! This does only imply for our original bots: Ghostly#0540 (432007827695861790), Ghostly Develepment#7555 (611390275582951445), Ghostly External#8976 (587310970649706496), Ghostly Essentials#8040 (754983053796835348), Ghostly Legacy#7995 (593098567019921408). If you're using any other bot that's not listed here, you should read their ToS instead
+ATTENTION! This does only imply for our original bots:
+
+- Ghostly#0540 (432007827695861790)
+- Ghostly Develepment#7555 (611390275582951445)
+- Ghostly External#8976 (587310970649706496)
+- Ghostly Essentials#8040 (754983053796835348)
+- Ghostly Legacy#7995 (593098567019921408)
+
+If you're using any other bot that's not listed here, you should read their ToS instead
 
 # Terms Of Service
 
